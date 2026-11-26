@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valley Green Landscaping | Contact &amp; Quotes</title>
+   <link rel="icon"  href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Valley Green Landscaping</h1>
+    <p>Reliable Lawn Care &amp; Yard Maintenance in the Fraser Valley</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services &amp; Pricing</a>
+    <a href="gallery.html">Project Gallery</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html" class="active">Contact &amp; Quotes</a>
+  </nav>
+
+  <div class="container">
+    <h2 style="color: #1b4332;">Request a Free Estimate</h2>
+    <p>Fill out the form below or reach out directly—we reply to all quote requests within 24 hours.</p>
+
+    <div class="columns">
+      <div class="col">
+        <h3>Contact Information</h3>
+        <p style="margin-top: 10px;"><strong>Owner:</strong> Emmanuel</p>
+        <p><strong>Service Area:</strong> Abbotsford &amp; Fraser Valley</p>
+        <p><strong>Phone:</strong> (604) 555-0194</p>
+        <p><strong>Email:</strong> quotes@valleygreenlandscaping.ca</p>
+        <br>
+        <h3>Hours of Operation</h3>
+        <p style="margin-top: 8px;">Monday – Friday: 8:00 AM – 6:00 PM</p>
+        <p>Saturday: 9:00 AM – 4:00 PM</p>
+        <p>Sunday: Closed</p>
+      </div>
+
+      <div class="col">
+        <h3>Quick Quote Form</h3>
+        <form onsubmit="event.preventDefault(); document.getElementById('form-status').innerHTML = 'Thank you! Your quote request has been received. Emmanuel will contact you within 24 hours.';">
+          <label for="name"><strong>Full Name:</strong></label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+
+          <label for="email"><strong>Email Address:</strong></label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+
+          <label for="service"><strong>Select Service:</strong></label>
+          <select id="service">
+            <option>Basic Lawn Care ($40/visit)</option>
+            <option>Garden &amp; Mulch Refresh ($85/visit)</option>
+            <option>Full Yard Cleanup ($140/visit)</option>
+            <option>Custom Seasonal Package</option>
+          </select>
+
+          <label for="notes"><strong>Yard Details:</strong></label>
+          <textarea id="notes" rows="3" placeholder="Tell us about your yard size or goals..."></textarea>
+
+          <button type="submit" class="btn">Send Quote Request</button>
+        </form>
+        <p id="form-status" style="color: #1b4332; font-weight: bold; margin-top: 15px;"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Valley Green Landscaping | Designed by Emmanuel</p>
+  </footer>
+
+</body>
+</html>

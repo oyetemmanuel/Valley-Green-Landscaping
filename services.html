@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valley Green Landscaping | Services &amp; Pricing</title>
+  <link rel="icon"  href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Valley Green Landscaping</h1>
+    <p>Reliable Lawn Care &amp; Yard Maintenance in the Fraser Valley</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html" class="active">Services &amp; Pricing</a>
+    <a href="gallery.html">Project Gallery</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact &amp; Quotes</a>
+  </nav>
+
+  <div class="container">
+    <h2 style="color: #1b4332;">Our Lawn &amp; Garden Packages</h2>
+    <p>Choose a one-time visit or save 10% when you book weekly summer maintenance.</p>
+
+    <div class="columns">
+      <div class="col">
+        <h3>Basic Lawn Care</h3>
+        <p><strong>$40 / visit</strong></p>
+        <p>Ideal for keeping front and back lawns tidy every week.</p>
+        <ul style="margin-left: 20px; margin-top: 10px;">
+          <li>Front &amp; backyard mowing</li>
+          <li>String trimming along fences</li>
+          <li>Sidewalk &amp; driveway blow-off</li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h3>Garden &amp; Mulch Refresh</h3>
+        <p><strong>$85 / visit</strong></p>
+        <p>Give your flower beds and borders a crisp, finished look.</p>
+        <ul style="margin-left: 20px; margin-top: 10px;">
+          <li>Full garden bed weeding</li>
+          <li>Crisp spade border edging</li>
+          <li>Fresh bark mulch spreading</li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h3>Full Yard Cleanup</h3>
+        <p><strong>$140 / visit</strong></p>
+        <p>Complete seasonal overhaul for overgrown yards.</p>
+        <ul style="margin-left: 20px; margin-top: 10px;">
+          <li>Includes Basic Lawn Care</li>
+          <li>Hedge &amp; shrub shaping</li>
+          <li>Green-waste bagging &amp; haul-away</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="hero" style="margin-top: 35px;">
+      <h3>Instant Package Summary</h3>
+      <p id="package-info">Click a button below to see what is recommended for your yard size:</p>
+      <br>
+      <button class="btn" onclick="document.getElementById('package-info').innerHTML = 'Small Townhouse or City Lot: We recommend Basic Lawn Care ($40/visit) every 7 to 10 days.'">Small Yard</button>
+      <button class="btn" onclick="document.getElementById('package-info').innerHTML = 'Standard Suburban Yard: Our Garden &amp; Mulch Refresh ($85) paired with bi-weekly mowing keeps everything sharp.'">Medium Yard</button>
+      <button class="btn" onclick="document.getElementById('package-info').innerHTML = 'Large Acreage or Overgrown Property: Start with a Full Yard Cleanup ($140) and customize a weekly plan.'">Large Yard</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Valley Green Landscaping | Designed by Emmanuel</p>
+  </footer>
+
+</body>
+</html>

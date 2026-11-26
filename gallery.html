@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valley Green Landscaping | Project Gallery</title>
+  <link rel="icon"  href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Valley Green Landscaping</h1>
+    <p>Reliable Lawn Care &amp; Yard Maintenance in the Fraser Valley</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services &amp; Pricing</a>
+    <a href="gallery.html" class="active">Project Gallery</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact &amp; Quotes</a>
+  </nav>
+
+  <div class="container">
+    <h2 style="color: #1b4332;">Interactive Project Viewer</h2>
+    <p>Click the buttons below to inspect our recent border, rockbed, and fencing projects:</p>
+
+    <div style="margin: 20px 0;">
+      <button class="btn" onclick="document.getElementById('gallery-img').src = 'images/img_terraces.jpg'; document.getElementById('caption').innerHTML = 'Tiered garden terrace weeding, edging, and seasonal planting.';">Garden Terraces</button>
+      <button class="btn" onclick="document.getElementById('gallery-img').src = 'images/img_rockbed.jpg'; document.getElementById('caption').innerHTML = 'Decorative river-rock pathway and low-maintenance shrub installation.';">Decorative Rockbed</button>
+      <button class="btn" onclick="document.getElementById('gallery-img').src = 'images/img_fencing.jpg'; document.getElementById('caption').innerHTML = 'Cedar privacy fence border trimming and stepping-stone lawn care.';">Cedar Fencing &amp; Lawn</button>
+    </div>
+
+    <img id="gallery-img" src="images/img_terraces.jpg" alt="Landscaping project photo" class="feature-img">
+    <p id="caption" style="font-weight: bold; color: #1b4332;">Tiered garden terrace weeding, edging, and seasonal planting.</p>
+
+    <div class="columns" style="margin-top: 30px;">
+      <div class="col">
+        <h3>Spring Cleanups</h3>
+        <p>Clearing winter branches, moss, and leaves so your grass gets full sunlight in early spring.</p>
+      </div>
+      <div class="col">
+        <h3>Precision Edging</h3>
+        <p>Clean vertical cuts between turf and garden beds prevent grass runners from invading flowers.</p>
+      </div>
+      <div class="col">
+        <h3>Hedge Shaping</h3>
+        <p>Level, clean trimming for cedar hedges, boxwoods, and ornamental shrubs.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Valley Green Landscaping | Designed by Emmanuel</p>
+  </footer>
+
+</body>
+</html>
